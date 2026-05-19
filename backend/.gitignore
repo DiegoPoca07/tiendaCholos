@@ -1,0 +1,7 @@
+#el .env no se sube por seguridad.
+/backend/.env
+
+*.env
+
+#no subir node_modules en el backend, ya que se pueden instalar con npm install y no es necesario subirlos al repositorio
+node_modules/

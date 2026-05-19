@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap');
+
+/* NAVBAR BASE */
+.navbar {
+  background-color: #222831;
+  padding: 1rem 0;
+  border-bottom: 1px solid #393E46;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* LOGO IZQUIERDA */
+.logo-link {
+  display: flex;
+  align-items: center;
+}
+
+.logo-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #F2EBE3;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* MENÚ CENTRADO */
+.nav-menu {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  justify-content: center;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #F2EBE3;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: opacity 0.3s ease;
+}
+
+.nav-link:hover {
+  opacity: 0.8;
+}
+
+/* ÍCONOS DERECHA */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.icon-link {
+  color: #F2EBE3;
+  font-size: 1.3rem;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.icon-link:hover {
+  opacity: 0.7;
+}
+
+/* BOTÓN DE USUARIO (DESPLEGABLE) */
+.user-button {
+  position: relative;
+  cursor: pointer;
+}
+
+.user-icon {
+  font-size: 1.3rem;
+  color: #F2EBE3;
+  transition: transform 0.2s;
+}
+
+.user-button:hover .user-icon {
+  transform: scale(1.1);
+}
+
+.user-menu {
+  position: absolute;
+  right: 0;
+  top: 120%;
+  background-color: #222831;
+  color: #F2EBE3;
+  border: 1px solid #393E46;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  display: none;
+  flex-direction: column;
+  z-index: 999;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.user-button:hover .user-menu {
+  display: flex;
+}
+
+.user-menu a {
+  text-decoration: none;
+  color: #F2EBE3;
+  padding: 0.4rem 0;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.user-menu a:hover {
+  color: #00ADB5;
+}
+
+/* RESPONSIVE - TABLET Y MÓVIL */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .logo-link {
+    justify-content: center;
+  }
+
+  .logo-image {
+    width: 50px;
+    height: 50px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .nav-icons {
+    gap: 1rem;
+    justify-content: center;
+  }
+
+  .nav-link {
+    font-size: 1rem;
+  }
+
+  .icon-link {
+    font-size: 1.3rem;
+  }
+}
